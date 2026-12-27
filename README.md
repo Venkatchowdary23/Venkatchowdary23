@@ -1,46 +1,36 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Venkat Doddapaneni — Data Engineer, Distributed Systems and Data Platforms"/>
+  <img src="assets/banner.svg" width="100%" alt="Venkateswar Rao Doddapaneni — Data Engineer, distributed systems and reliable data"/>
 </div>
 
-## About me
+## The engineer behind the data
 
-I'm a **Data Engineer** focused on building reliable, scalable data platforms. My work spans real-time and batch ingestion, workflow orchestration, database migration, and performance optimization.
+I'm **Venkateswar Rao Doddapaneni**, a Data Engineer working across streaming, batch pipelines, distributed workflows, and cloud data platforms.
 
-I care about making pipelines predictable in production: validated data, safe retries, resilient workflows, and clear operational visibility.
+I focus on the parts of engineering that matter after a system goes live: correctness, recoverability, observability, and performance.
 
-## Engineering expertise
+## My engineering stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages & APIs** | Python · SQL · REST APIs |
-| **Streaming & ingestion** | Apache Kafka · Azure Event Hubs · Azure Blob Storage |
-| **Workflow orchestration** | Temporal · Apache Airflow |
-| **Data platforms** | PostgreSQL · MongoDB · Azure Cosmos DB · Redis |
-| **Cloud & infrastructure** | Microsoft Azure · Docker · Kubernetes |
-| **Quality & delivery** | Pytest · Git · CI/CD · Data validation |
+| Build | Orchestrate | Persist | Operate |
+| :--- | :--- | :--- | :--- |
+| Python · SQL | Temporal · Airflow | PostgreSQL · MongoDB | Azure · Kubernetes |
+| REST APIs · Kafka | Event-driven workflows | Cosmos DB · Redis | Docker · Git · Pytest |
 
-## What I focus on
-
-| | |
-| :--- | :--- |
-| **Reliable ingestion** | Batch and event-driven pipelines with validation, retries, and idempotency. |
-| **Distributed workflows** | Durable orchestration, fault recovery, and operational visibility. |
-| **Data migration** | Schema evolution, reconciliation, and migration validation. |
-| **Database performance** | Query optimization, indexing, efficient writes, and throughput analysis. |
-| **Data quality** | Consistency checks, completeness, and actionable failure reporting. |
-
-## Engineering principles
+## How I approach a data system
 
 ```text
-Validate at the boundary.
-Design for replay and recovery.
-Measure before optimizing.
-Make failures visible.
-Keep the system reproducible.
+Sources  ──►  Ingestion  ──►  Processing  ──►  Storage  ──►  Analytics
+                 │                 │              │
+              Validate          Recover        Reconcile
+                 └─────────────────┴──────────────┘
+                      Monitor · Measure · Improve
 ```
 
-## Activity
+- **Ingestion:** predictable batch and event-driven data flows.
+- **Orchestration:** durable execution, safe retries, and failure recovery.
+- **Data platforms:** schema design, migration, reconciliation, and tuning.
+- **Operations:** observable pipelines, reproducible execution, and measurable performance.
 
-My GitHub contribution calendar is available below on my [profile](https://github.com/Venkatchowdary23#js-contribution-activity).
+## GitHub activity
 
----
+[View my contribution activity](https://github.com/Venkatchowdary23#js-contribution-activity)
+
