@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Venkateswar Rao Doddapaneni — Data Engineer, Applied AI</title>
+<desc id="desc">A syntax-highlighted Python profile in an original dark code-editor-inspired window. Full name: Venkateswar Rao Doddapaneni.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111522"/><stop offset="1" stop-color="#191C34"/></linearGradient><linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="418" rx="18" fill="url(#bg)" stroke="#39405B" stroke-width="2"/>
+<path d="M18 1H1182Q1199 1 1199 18V53H1V18Q1 1 18 1Z" fill="#242A40"/>
+<rect x="1" y="53" width="57" height="331" fill="#121827"/>
+<path d="M58 53V384" stroke="#2B354C"/>
+<g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<g font-size="15" fill="#B9C3D9"><circle cx="27" cy="26" r="5" fill="#A78BFA"/><text x="44" y="31" font-weight="700">profile.py</text><text x="1160" y="31" text-anchor="end" fill="#97A6C4">PYTHON 3</text></g>
+<path d="M15 51H154" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<g font-size="17" fill="#71809C" text-anchor="end">
+<text x="42" y="92">01</text><text x="42" y="133">02</text><text x="42" y="181">03</text><text x="42" y="224">04</text><text x="42" y="265">05</text><text x="42" y="306">06</text><text x="42" y="347">07</text>
+</g>
+<text x="81" y="92" font-size="23" fill="#8899B4"># Data engineering meets artificial intelligence</text>
+<text x="81" y="133" font-size="30" font-weight="700"><tspan fill="#C4B5FD">class</tspan><tspan fill="#7DD3FC"> Engineer</tspan><tspan fill="#E5E7EB">:</tspan></text>
+<rect x="59" y="146" width="1138" height="52" fill="#222D46"/>
+<rect x="59" y="146" width="4" height="52" fill="#A78BFA"/>
+<path d="M103 144V350" stroke="#35435C" stroke-dasharray="3 6"/>
+<text x="120" y="181" font-size="33" font-weight="700"><tspan fill="#C7D2FE">name</tspan><tspan fill="#E5E7EB"> = </tspan><tspan fill="#86EFAC">"Venkateswar Rao Doddapaneni"</tspan></text>
+<text x="120" y="224" font-size="27"><tspan fill="#C7D2FE">role</tspan><tspan fill="#E5E7EB"> = </tspan><tspan fill="#86EFAC">"Data Engineer | Applied AI"</tspan></text>
+<text x="120" y="265" font-size="25"><tspan fill="#C7D2FE">builds</tspan><tspan fill="#E5E7EB"> = [</tspan><tspan fill="#FCD34D">"Data Pipelines", "Cloud Platforms"</tspan><tspan fill="#E5E7EB">]</tspan></text>
+<text x="120" y="306" font-size="25"><tspan fill="#C7D2FE">exploring</tspan><tspan fill="#E5E7EB"> = [</tspan><tspan fill="#FCD34D">"LLMs", "RAG", "AI Agents", "LLMOps"</tspan><tspan fill="#E5E7EB">]</tspan></text>
+<text x="120" y="347" font-size="25"><tspan fill="#C7D2FE">principle</tspan><tspan fill="#E5E7EB"> = </tspan><tspan fill="#86EFAC">"Reliable by design"</tspan></text><rect x="665" y="324" width="3" height="27" rx="1" fill="#A78BFA"/>
+<path d="M1 384H1199V401Q1199 419 1182 419H18Q1 419 1 401Z" fill="#252D46"/>
+<g font-size="14" fill="#B7C3DE"><circle cx="27" cy="401" r="4" fill="#86EFAC"/><text x="40" y="406">DATA SYSTEMS + AI</text><text x="1165" y="406" text-anchor="end">UTF-8  ·  DATA / AI</text></g>
+</g></svg>
