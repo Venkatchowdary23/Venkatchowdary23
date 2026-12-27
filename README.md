@@ -1,31 +1,49 @@
 <div align="center">
-  <img src="assets/terminal-ai-banner.svg" width="100%" alt="Venkateswar Rao Doddapaneni — Data Engineer and Applied AI; distributed systems, real-time pipelines and AI-powered data applications"/>
+  <img src="assets/code-profile.svg" width="100%" alt="Venkateswar Rao Doddapaneni — Data Engineer with a growing focus on Applied AI"/>
 </div>
 
-### `$ cat about.md`
+I'm **Venkateswar Rao Doddapaneni**, a Data Engineer building reliable data platforms and distributed workflows, with a growing focus on applied AI.
 
-I'm **Venkateswar Rao Doddapaneni**, a Data Engineer focused on dependable data platforms, distributed workflow orchestration, database migration, and performance engineering. I am also exploring how applied AI can make data platforms more intelligent, accessible, and automated.
+### `skills.json`
 
-### `$ ls technology-stack`
+```json
+{
+  "languages": ["Python", "SQL"],
+  "streaming": ["Apache Kafka", "Azure Event Hubs"],
+  "orchestration": ["Temporal", "Apache Airflow"],
+  "databases": ["PostgreSQL", "MongoDB", "Cosmos DB", "Redis"],
+  "infrastructure": ["Azure", "Docker", "Kubernetes"],
+  "engineering": ["REST APIs", "Pytest", "Git", "CI/CD"]
+}
+```
 
-<img src="assets/technology-stack.svg" width="100%" alt="Python, SQL, REST APIs, Pytest; Kafka, Temporal, Apache Airflow, Event Hubs; PostgreSQL, MongoDB, Cosmos DB, Redis; Azure, Docker, Kubernetes, Git and CI/CD"/>
+### `ai.py`
 
-### `$ ls applied-ai`
+```python
+# Current learning and building focus
 
-**Current AI focus** — building knowledge at the intersection of data engineering and AI.
+applied_ai = [
+    "LLM integration",
+    "Retrieval-Augmented Generation (RAG)",
+    "AI agents and workflow automation",
+    "Natural language to SQL",
+    "LLMOps, evaluation and observability",
+]
+```
 
-- LLM integration and natural-language-to-SQL workflows.
-- Retrieval-augmented generation (RAG) and intelligent data exploration.
-- AI-assisted data validation and automation.
-- Evaluation, observability, and reliable AI application design.
+### `principles.py`
 
-### `$ cat engineering-principles.txt`
+```python
+def engineering_priorities():
+    return (
+        "Data correctness",
+        "Reliable execution and recovery",
+        "Measurable performance",
+        "Observability by design",
+        "Reproducible systems",
+    )
+```
 
-- Design pipelines for **replay, recovery and correctness**.
-- Build systems with **observability and measurable performance**.
-- Automate validation and make failures actionable.
-- Keep data infrastructure reproducible and maintainable.
-
-### `$ git activity`
+### `activity.log`
 
 [GitHub contribution history](https://github.com/Venkatchowdary23#js-contribution-activity)
