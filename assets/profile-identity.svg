@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="382" viewBox="0 0 1000 382" role="img" aria-labelledby="title desc">
+<title id="title">Venkateswar Rao Doddapaneni</title>
+<desc id="desc">Venkateswar Rao Doddapaneni, Data Engineer. Modern ivory and teal identity banner with a centered full name.</desc>
+<defs>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#208B7A" opacity=".18"/></pattern>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBFCF8"/><stop offset="1" stop-color="#EAF4EF"/></linearGradient>
+<clipPath id="rounded"><rect width="1000" height="382" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#rounded)">
+<rect width="1000" height="382" fill="url(#panel)"/>
+<rect width="1000" height="382" fill="url(#dots)"/>
+<path d="M0 0H175L0 172Z" fill="#CFE5DB"/>
+<path d="M1000 382H825L1000 210Z" fill="#B9DED0"/>
+<g fill="none" stroke="#208B7A" stroke-width="2" opacity=".26">
+<path d="M28 94H68V54H110"/><path d="M890 328H932V288H972"/>
+<path d="M30 310H72V345H116"/><path d="M884 37H928V72H972"/>
+</g>
+<g fill="#208B7A" opacity=".48"><circle cx="28" cy="94" r="4"/><circle cx="110" cy="54" r="4"/><circle cx="890" cy="328" r="4"/><circle cx="972" cy="288" r="4"/><circle cx="30" cy="310" r="4"/><circle cx="116" cy="345" r="4"/><circle cx="884" cy="37" r="4"/><circle cx="972" cy="72" r="4"/></g>
+<rect x="105" y="31" width="790" height="320" rx="17" fill="#FBFCF8" stroke="#A9CBBE" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="413" y="54" width="174" height="31" rx="15.5" fill="#DDEFE9"/>
+<text x="500" y="75" font-size="15" font-weight="700" fill="#116B5D" letter-spacing="1.4">DATA ENGINEER</text>
+<text x="500" y="145" font-size="58" font-weight="700" fill="#142822" letter-spacing="-1.1">Venkateswar Rao</text>
+<text x="500" y="209" font-size="58" font-weight="700" fill="#142822" letter-spacing="-1.1">Doddapaneni</text>
+<path d="M466 234H534" stroke="#218B79" stroke-width="4" stroke-linecap="round"/>
+<text x="500" y="268" font-size="21" fill="#36574B">Reliable data pipelines and distributed systems</text>
+<path d="M213 290H787" stroke="#D2DFD8"/>
+<g font-size="15" font-weight="700" fill="#116B5D">
+<text x="276" y="318">STREAMING</text><text x="500" y="318">ORCHESTRATION</text><text x="724" y="318">DATA QUALITY</text>
+</g>
+<g fill="#89B5A5"><circle cx="386" cy="313" r="3"/><circle cx="615" cy="313" r="3"/></g>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="380" rx="21" fill="none" stroke="#8AB8A9" stroke-width="2"/>
+</svg>
