@@ -1,48 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-  <title id="title">Venkat Doddapaneni — Data Engineer</title>
-  <desc id="desc">Dark navy banner with a diagram showing data flowing from sources through ingestion, processing and storage to analytics.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1323"/><stop offset="1" stop-color="#132C42"/></linearGradient>
-    <linearGradient id="line"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7DD3FC" stroke-opacity=".065"/></pattern>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5EEAD4"/></marker>
-  </defs>
-  <rect width="1200" height="390" rx="23" fill="url(#bg)"/>
-  <rect width="1200" height="390" rx="23" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="388" rx="22" fill="none" stroke="#2A4960" stroke-width="2"/>
-  <path d="M48 58H110" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="48" y="95" font-size="16" letter-spacing="3" fill="#67E8F9" font-weight="700">DATA ENGINEERING</text>
-    <text x="48" y="157" font-size="49" letter-spacing="-1.7" fill="#F8FAFC" font-weight="700">Venkat Doddapaneni</text>
-    <text x="48" y="196" font-size="25" fill="#A5F3FC">Distributed systems &amp; data platforms</text>
-    <text x="48" y="244" font-size="19" fill="#C5D5E5">Building reliable pipelines and scalable</text>
-    <text x="48" y="271" font-size="19" fill="#C5D5E5">data infrastructure.</text>
-    <g font-size="14" font-weight="700">
-      <rect x="48" y="313" width="121" height="34" rx="8" fill="#18384C" stroke="#306179"/><text x="108.5" y="335" fill="#BAE6FD" text-anchor="middle">STREAMING</text>
-      <rect x="181" y="313" width="154" height="34" rx="8" fill="#18384C" stroke="#306179"/><text x="258" y="335" fill="#BAE6FD" text-anchor="middle">ORCHESTRATION</text>
-      <rect x="347" y="313" width="141" height="34" rx="8" fill="#18384C" stroke="#306179"/><text x="417.5" y="335" fill="#BAE6FD" text-anchor="middle">DATA QUALITY</text>
-    </g>
-    <g transform="translate(650 52)">
-      <text x="0" y="18" font-size="13" font-weight="700" letter-spacing="2.4" fill="#8CB6CC">DATA FLOW</text>
-      <g fill="none" stroke="#5EEAD4" stroke-width="2.2" marker-end="url(#arrow)">
-        <path d="M130 75H155"/><path d="M286 75H311"/>
-        <path d="M381 111V183"/><path d="M311 219H286"/><path d="M155 219H130"/>
-      </g>
-      <g fill="#102B3C" stroke="#397188" stroke-width="1.5">
-        <rect x="0" y="39" width="130" height="72" rx="12"/><rect x="156" y="39" width="130" height="72" rx="12"/>
-        <rect x="312" y="39" width="138" height="72" rx="12"/><rect x="312" y="183" width="138" height="72" rx="12"/>
-        <rect x="156" y="183" width="130" height="72" rx="12"/><rect x="0" y="183" width="130" height="72" rx="12"/>
-      </g>
-      <g font-size="16" font-weight="700" fill="#F0F9FF" text-anchor="middle">
-        <text x="65" y="73">Sources</text><text x="221" y="73">Ingestion</text><text x="381" y="73">Validation</text>
-        <text x="381" y="217">Processing</text><text x="221" y="217">Storage</text><text x="65" y="217">Analytics</text>
-      </g>
-      <g font-size="12.5" fill="#B3D1E0" text-anchor="middle">
-        <text x="65" y="94">APIs · Events</text><text x="221" y="94">Kafka · Batch</text><text x="381" y="94">Schema · Quality</text>
-        <text x="381" y="238">Python · SQL</text><text x="221" y="238">PostgreSQL</text><text x="65" y="238">Insights</text>
-      </g>
-      <path d="M0 280H450" stroke="#315568" stroke-dasharray="4 5"/>
-      <text x="225" y="301" fill="#8EE1D9" text-anchor="middle" font-size="14">Reliability · Observability · Performance</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Venkateswar Rao Doddapaneni — Data Engineer</title>
+<desc id="desc">An editorial engineering identity in graphite, ivory and amber. A schematic connects ingest, transform and serve, with quality and observability across the system.</desc>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91A5A7" opacity=".16"/></pattern>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#171C1B"/><stop offset="1" stop-color="#252E2B"/></linearGradient>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#F2BA70"/></marker>
+</defs>
+<rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+<rect x="743" y="0" width="457" height="420" rx="18" fill="url(#dots)"/>
+<rect x="1" y="1" width="1198" height="418" rx="17" fill="none" stroke="#53615A" stroke-width="2"/>
+<path d="M44 44H1160" stroke="#48564E"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="46" y="35" fill="#F2BA70" font-size="13" letter-spacing="2.4" font-weight="700">ENGINEERING / DATA SYSTEMS</text>
+ <text x="1156" y="35" text-anchor="end" fill="#B6C1B9" font-size="13" letter-spacing="1.8">PYTHON · SQL · CLOUD</text>
+ <text x="46" y="117" fill="#F5F2E8" font-size="57" font-weight="700" letter-spacing="-1.8">Venkateswar Rao</text>
+ <text x="46" y="183" fill="#F5F2E8" font-size="57" font-weight="700" letter-spacing="-1.8">Doddapaneni</text>
+ <path d="M47 216H106" stroke="#F2BA70" stroke-width="5" stroke-linecap="round"/>
+ <text x="46" y="255" font-size="27" font-weight="700" fill="#F2BA70">Data Engineer</text>
+ <text x="46" y="290" font-size="21" fill="#D2DCD4">Distributed systems. Reliable data.</text>
+ <text x="46" y="318" font-size="21" fill="#D2DCD4">Built for scale and recovery.</text>
+ <path d="M46 362H683" stroke="#48564E"/>
+ <text x="46" y="390" font-size="13" fill="#B6C1B9" font-family="monospace" letter-spacing="1">STREAMING  /  ORCHESTRATION  /  DATA QUALITY</text>
+ <g transform="translate(745 70)">
+  <text x="0" y="0" font-size="13" font-weight="700" fill="#B6C1B9" letter-spacing="2">SYSTEM DESIGN</text>
+  <rect x="0" y="22" width="410" height="270" rx="12" fill="#1B2320" stroke="#52635A"/>
+  <g fill="none" stroke="#F2BA70" stroke-width="2" marker-end="url(#arrow)">
+   <path d="M130 82H144"/><path d="M265 82H279"/>
+   <path d="M340 117V147H205V174"/>
+   <path d="M70 117V147H205"/>
   </g>
+  <g fill="#26362E" stroke="#64796B" stroke-width="1.5">
+   <rect x="14" y="50" width="116" height="67" rx="7"/>
+   <rect x="145" y="50" width="120" height="67" rx="7"/>
+   <rect x="280" y="50" width="116" height="67" rx="7"/>
+   <rect x="14" y="175" width="382" height="88" rx="7" fill="#28342D" stroke="#AB8555"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#F5F2E8" text-anchor="middle">
+   <text x="72" y="80">INGEST</text><text x="205" y="80">TRANSFORM</text><text x="338" y="80">SERVE</text>
+   <text x="205" y="207" fill="#F2BA70">QUALITY &amp; OBSERVABILITY</text>
+  </g>
+  <g font-size="12" fill="#B6C1B9" text-anchor="middle">
+   <text x="72" y="99">Kafka · APIs</text><text x="205" y="99">Python · SQL</text><text x="338" y="99">PostgreSQL</text>
+   <text x="205" y="232">Validation · Retries · Monitoring</text>
+   <text x="205" y="250">Reliable by design</text>
+  </g>
+ </g>
+</g>
 </svg>
