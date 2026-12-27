@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/code-profile.svg" width="100%" alt="Venkateswar Rao Doddapaneni — Data Engineer with a growing focus on Applied AI"/>
+  <img src="assets/animated-code-profile.svg" width="100%" alt="Venkateswar Rao Doddapaneni — Data Engineer with a growing focus on Applied AI"/>
 </div>
 
 I'm **Venkateswar Rao Doddapaneni**, a Data Engineer building reliable data platforms and distributed workflows, with a growing focus on applied AI.
