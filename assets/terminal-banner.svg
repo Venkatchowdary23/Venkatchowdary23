@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="442" viewBox="0 0 1200 442" role="img" aria-labelledby="t d">
+<title id="t">Venkateswar Rao Doddapaneni — Data Engineer</title>
+<desc id="d">Dark developer terminal with the complete name, role and a pipeline connecting sources, streaming, processing and data storage.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090F1B"/><stop offset="1" stop-color="#101D32"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#A3E635"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4CA6D0" stroke-opacity=".055"/></pattern>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#22D3EE"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="440" rx="17" fill="url(#bg)" stroke="#344B68" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="440" rx="17" fill="url(#grid)"/>
+<path d="M18 1H1182Q1199 1 1199 18V53H1V18Q1 1 18 1Z" fill="#18243A"/>
+<g fill="#F87171"><circle cx="28" cy="27" r="6"/></g><circle cx="48" cy="27" r="6" fill="#FBBF24"/><circle cx="68" cy="27" r="6" fill="#4ADE80"/>
+<g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="600" y="32" font-size="15" fill="#A5B6CC" text-anchor="middle">venkat@data-platform:~</text>
+<text x="1160" y="32" font-size="13" fill="#67E8F9" text-anchor="end">ENGINEERING PROFILE</text>
+<text x="43" y="88" font-size="17" fill="#67E8F9"><tspan font-weight="bold">~ $</tspan><tspan fill="#E2E8F0"> whoami</tspan></text>
+<text x="43" y="145" font-size="48" font-weight="700" fill="#F8FAFC" letter-spacing="-1.4">Venkateswar Rao Doddapaneni</text>
+<rect x="43" y="163" width="1114" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="43" y="201" font-size="25" font-weight="700" fill="#67E8F9">DATA ENGINEER</text>
+<text x="43" y="231" font-size="17" fill="#A8BDD3">Distributed systems · Real-time pipelines · Cloud data platforms</text>
+<text x="43" y="272" font-size="15" fill="#67E8F9"><tspan font-weight="bold">~ $</tspan><tspan fill="#E2E8F0"> architecture --overview</tspan></text>
+<g stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M292 325H319"/><path d="M586 325H613"/><path d="M880 325H907"/>
+</g>
+<g fill="#0D1A2C" stroke="#39546F" stroke-width="1.5">
+<rect x="43" y="287" width="248" height="76" rx="10"/>
+<rect x="320" y="287" width="265" height="76" rx="10"/>
+<rect x="614" y="287" width="265" height="76" rx="10"/>
+<rect x="908" y="287" width="249" height="76" rx="10"/>
+</g>
+<g font-size="16" font-weight="700" fill="#A3E635">
+<text x="61" y="314">01 / INGEST</text><text x="338" y="314">02 / STREAM</text><text x="632" y="314">03 / PROCESS</text><text x="926" y="314">04 / SERVE</text>
+</g>
+<g font-size="16" fill="#D1DFED">
+<text x="61" y="343">APIs · Events</text><text x="338" y="343">Kafka · Event Hubs</text><text x="632" y="343">Python · Temporal</text><text x="926" y="343">SQL · PostgreSQL</text>
+</g>
+<path d="M43 387H1157" stroke="#344B68" stroke-dasharray="3 6"/>
+<circle cx="51" cy="410" r="5" fill="#A3E635"/>
+<text x="67" y="415" font-size="14" fill="#B6C8DB">DESIGN FOR RELIABILITY / RECOVERY / OBSERVABILITY</text>
+<text x="1157" y="415" text-anchor="end" fill="#67E8F9" font-size="14">DATA &gt; INSIGHTS_</text>
+</g></svg>
